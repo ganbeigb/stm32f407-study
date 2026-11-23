@@ -3,6 +3,24 @@
 从零开始学 STM32F407VET6，用**标准外设库（StdPeriph V1.8.0）**开发，不用 HAL。
 每一讲一个外设、一个可运行的小程序，按讲次提交 git。
 
+目标是打基础，后面接**智能车**（电机 PWM、编码器、传感器、循迹）。
+
+## 目录说明
+
+```
+D:\智能车学习\stm32f407\
+├─ 第一个项目\          ← 学习工程（进 Git），每讲都在这里改
+│   ├─ project.uvprojx  Keil 工程
+│   ├─ User\            自己写的代码（main.c、conf.h、system_stm32f4xx.c）
+│   ├─ Startup\         startup_stm32f40_41xxx.s
+│   ├─ Libraries\       ST 标准库 V1.8.0（不要改）
+│   └─ Objects\         编译产物
+├─ 参考工程\            ← 和第一个项目同源的、已编译通过的参考版（本地，不入库）
+├─ 库资料\              ← ST 官方 V1.8.0 完整包（177MB，含例程/文档，本地，不入库）
+├─ README.md
+└─ 步骤清单.md          第 0 讲：从零新建工程的完整操作
+```
+
 ## 硬件与工具
 
 | 项 | 内容 |
@@ -12,27 +30,11 @@
 | IDE | Keil MDK 5.24a，ARMCC 5.06（AC5） |
 | 库 | STM32F4xx StdPeriph V1.8.0（2016-11-09，官方最后一版） |
 
-## 目录结构
-
-```
-my_first_project/
-├─ my_first_project.uvprojx    Keil 工程
-├─ User/                       自己写的代码（每讲主要改这里）
-│   ├─ main.c
-│   ├─ stm32f4xx_conf.h        标准库配置：用哪个外设开哪个头文件
-│   └─ system_stm32f4xx.c      时钟初始化（SystemInit → 168MHz）
-├─ Startup/                    startup_stm32f40_41xxx.s
-├─ Libraries/                  ST 标准库（不要改）
-│   ├─ CMSIS/
-│   └─ STM32F4xx_StdPeriph_Driver/
-└─ 步骤清单.md                  第 0 讲：从零新建工程的完整操作
-```
-
 ## 学习路线
 
 | 讲 | 内容 | 产出 | 状态 |
 |---|---|---|---|
-| 0 | 从零新建工程（选器件、加文件、配 4 处设置） | 能编译的空工程 | ✅ |
+| 0 | 从零新建工程（选器件、加文件、配 4 处设置） | 能编译的空工程 | 🔄 进行中（已建工程，待加文件） |
 | 1 | GPIO 输出：点灯、流水灯 | LED 闪烁 | ⬜ |
 | 2 | GPIO 深入：推挽/开漏/上下拉/速度 | 对比实验 | ⬜ |
 | 3 | GPIO 输入 + 按键消抖 | 按键控制 LED | ⬜ |
@@ -52,7 +54,7 @@ my_first_project/
 
 ## 编译方法
 
-1. 双击 `my_first_project.uvprojx`
+1. 双击 `第一个项目\project.uvprojx`
 2. `F7` 编译，看到 `0 Error(s), 0 Warning(s)` 即可
 3. `F8` 用 ST-Link 下载（ST-Link 的 3.3V 不要接板子）
 

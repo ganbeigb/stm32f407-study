@@ -21,3 +21,7 @@ JLinkLog.txt
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# 本地参考资料（体积大，只放本地）
+参考工程/
+库资料/
