@@ -54,7 +54,7 @@ D:\智能车学习\stm32f407\
 
 ## 编译方法
 
-1. 双击 `第一个项目\project.uvprojx`
+1. 双击 `0第一个项目\project.uvprojx`
 2. `F7` 编译，看到 `0 Error(s), 0 Warning(s)` 即可
 3. `F8` 用 ST-Link 下载（ST-Link 的 3.3V 不要接板子）
 
